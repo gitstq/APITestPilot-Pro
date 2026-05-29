@@ -1,0 +1,13 @@
+# APIContract-Forge 🔧
+# Lightweight API Contract Testing & Documentation Sync Engine
+# Python 3.8+ required
+
+# No external dependencies required - uses only Python standard library
+# This file is kept for compatibility with pip install
+
+# Optional dependencies for enhanced functionality
+# Uncomment if needed:
+
+# requests>=2.28.0  # Alternative HTTP client (optional)
+# pyyaml>=6.0       # YAML support for contract files (optional)
+# jinja2>=3.1.0     # Template engine for custom reports (optional)
